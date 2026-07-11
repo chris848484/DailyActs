@@ -52,8 +52,8 @@
   #app{
     width:100%;
     max-width:var(--app-max);
-    height:100dvh;
-    height:100vh;
+    height:100vh;   /* 구형 브라우저 폴백 */
+    height:100dvh;  /* 최신: 브라우저 툴바에 맞춰 자동 축소 → 하단 버튼이 툴바에 안 가림 */
     margin:0 auto;
     position:relative;
     overflow:hidden;
